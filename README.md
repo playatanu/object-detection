@@ -77,4 +77,3 @@ Ultra-fast detection model designed for real-time applications with excellent sp
 - Frameworks: PyTorch, ONNX Runtime, OpenCV
 
 ---
-
